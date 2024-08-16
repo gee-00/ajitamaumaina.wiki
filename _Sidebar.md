@@ -1,1 +1,3 @@
-情報増えてきたらサイドバー使いましょうねー
+github アカウントの作り方
+https://docs.github.com/ja/get-started/start-your-journey/creating-an-account-on-github
+一旦これで・・
