@@ -17,3 +17,4 @@ Welcome to the ajitamaumaina wiki!
 ・他ライバーも勿論も併走しているので戦略等は要確認、雑なギフト等は不利になる可能性も考慮
 
 ・何かある場合は総監督に相談
+![](https://github.com/user-attachments/assets/0158b848-6063-4817-8bc0-79f4bc004f03)
