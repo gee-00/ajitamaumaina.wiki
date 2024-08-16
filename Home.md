@@ -1,7 +1,5 @@
 Welcome to the ajitamaumaina wiki!
 
-Welcome to the ajitamaumaina wiki!
-
 # 総監督のお話ざっくり箇条書き
 - ＋6を取るためのあれこれ
     - ギフトを投げる際はぽんずさんに確認
