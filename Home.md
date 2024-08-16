@@ -1,4 +1,4 @@
-　iriam配信者の味玉味玉ぽんずさんに関するまとめです\
+　iriam配信者の味玉ぽんずさんに関するまとめです\
 　[twitter](https://x.com/ajitamaumaina)\
 　[iriam](https://t.co/2Vwc6CgEui)
 
