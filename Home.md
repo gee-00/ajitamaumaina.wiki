@@ -1,3 +1,5 @@
+　パブリックドメインなので、リンク拡散自由です。\
+  [参考になったら、TwilightSailの配信見にきてくれると嬉しいです。](https://x.com/Twilight_Sail)
 　iriam配信者の味玉ぽんずさんに関するまとめです\
 　[twitter](https://x.com/ajitamaumaina)\
 　[iriam](https://t.co/2Vwc6CgEui)
